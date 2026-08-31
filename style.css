@@ -1,0 +1,13 @@
+/* Mengubah warna judul */
+h1 {
+    color: blue;
+}
+
+p {
+    color: gray;
+}
+
+button {
+    background-color: green;
+    color: white;
+}
